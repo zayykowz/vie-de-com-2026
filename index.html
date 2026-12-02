@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vie de com' 2026</title>
+<meta name="description" content="Le wrapped 2026 d'Angelo : étudiant, photographe sportif et communicant en alternance.">
+<meta name="theme-color" content="#FFD83D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Bibliothèque de dessins (réutilisés avec <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="d-camera" viewBox="0 0 64 64"><rect x="6" y="18" width="52" height="36" rx="7" fill="#FFF8EC"/><path d="M22 18l4-7h12l4 7" fill="#FFF8EC"/><circle cx="32" cy="36" r="11" fill="#15131A"/><circle cx="32" cy="36" r="5" fill="#5B5BFF"/><circle cx="49" cy="25" r="2.5" fill="#FF4D2E"/></symbol>
+    <symbol id="d-cup" viewBox="0 0 64 64"><path d="M14 26h30v18a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10z" fill="#FFF8EC"/><path d="M44 30h4a6 6 0 0 1 0 12h-4" fill="none"/><path class="steam" d="M22 18c-3-4 3-6 0-10M30 18c-3-4 3-6 0-10M38 18c-3-4 3-6 0-10" fill="none"/></symbol>
+    <symbol id="d-clock" viewBox="0 0 64 64"><circle cx="32" cy="36" r="20" fill="#FFF8EC"/><path d="M32 24v12l8 5" fill="none"/><path d="M12 18a8 8 0 0 1 12-6M52 18a8 8 0 0 0-12-6M20 56l-4 5M44 56l4 5" fill="none"/></symbol>
+    <symbol id="d-bubble" viewBox="0 0 64 64"><path d="M8 14h48v30H26l-12 10V44H8z" fill="#FFF8EC"/><circle cx="22" cy="29" r="2.5" fill="#15131A"/><circle cx="32" cy="29" r="2.5" fill="#15131A"/><circle cx="42" cy="29" r="2.5" fill="#15131A"/></symbol>
+    <symbol id="d-cursor" viewBox="0 0 64 64"><path d="M14 8l34 22-15 3 9 18-7 3-9-18-12 9z" fill="#FFF8EC"/></symbol>
+    <symbol id="d-flash" viewBox="0 0 64 64"><path d="M32 4l6 18 18-6-12 15 14 10-18 1 2 18-10-15-10 15 2-18-18-1 14-10L8 16l18 6z" fill="#FFD83D"/></symbol>
+    <symbol id="d-ball" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#FFF8EC"/><path d="M32 22l9 7-3 11H26l-3-11z" fill="#15131A"/><path d="M32 6v16M41 29l15-5M38 40l9 13M26 40l-9 13M23 29L8 24" fill="none"/></symbol>
+    <symbol id="d-heart" viewBox="0 0 64 64"><path d="M32 54S8 40 8 23a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 17-24 31-24 31z" fill="#FF1F3D"/></symbol>
+    <symbol id="d-brief" viewBox="0 0 64 64"><rect x="8" y="20" width="48" height="34" rx="5" fill="#FFF8EC"/><path d="M24 20v-6h16v6M8 34h48" fill="none"/><rect x="28" y="30" width="8" height="8" rx="2" fill="#1FD18B"/></symbol>
+    <symbol id="d-bag" viewBox="0 0 64 64"><rect x="14" y="14" width="36" height="44" rx="12" fill="#FFF8EC"/><rect x="20" y="36" width="24" height="16" rx="4" fill="#5B5BFF"/><path d="M24 14a8 8 0 0 1 16 0" fill="none"/></symbol>
+    <symbol id="d-brush" viewBox="0 0 64 64"><path d="M40 8l16 16-22 22-16-16z" fill="#FFF8EC"/><path d="M18 30l16 16-6 6c-6 6-18 6-20 4 4-2 4-8 4-12z" fill="#1FD18B"/></symbol>
+    <symbol id="d-box" viewBox="0 0 64 64"><path d="M10 22h44l-6 34H16z" fill="#FFF8EC"/><path d="M22 22l2 34M42 22l-2 34" fill="none"/><path d="M14 22c2-10 34-10 36 0" fill="#FF8A3D"/></symbol>
+    <symbol id="d-coin" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="#FFD83D"/><text x="32" y="41" text-anchor="middle" font-size="26" font-weight="800" fill="#15131A" stroke="none" font-family="sans-serif">€</text></symbol>
+    <symbol id="d-tram" viewBox="0 0 64 64"><rect x="6" y="14" width="52" height="34" rx="10" fill="#8E5BFF"/><rect x="12" y="20" width="12" height="12" rx="2" fill="#FFF8EC"/><rect x="26" y="20" width="12" height="12" rx="2" fill="#FFF8EC"/><rect x="40" y="20" width="12" height="12" rx="2" fill="#FFF8EC"/><circle cx="18" cy="52" r="4" fill="#15131A"/><circle cx="46" cy="52" r="4" fill="#15131A"/></symbol>
+    <symbol id="d-bed" viewBox="0 0 64 64"><path d="M6 50V18M6 38h52v12" fill="none"/><rect x="10" y="28" width="14" height="10" rx="4" fill="#FFF8EC"/><path d="M24 38v-8h30a4 4 0 0 1 4 4v4z" fill="#FF1F3D"/></symbol>
+    <symbol id="d-vinyl" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="#15131A"/><circle cx="32" cy="32" r="20" fill="none" stroke="#3a3640"/><circle cx="32" cy="32" r="9" fill="#FF9ECF"/><circle cx="32" cy="32" r="2" fill="#15131A"/></symbol>
+    <symbol id="d-note" viewBox="0 0 64 64"><path d="M24 46V12l28-6v34" fill="none"/><ellipse cx="18" cy="46" rx="8" ry="6" fill="#15131A"/><ellipse cx="46" cy="40" rx="8" ry="6" fill="#15131A"/></symbol>
+    <symbol id="d-spark" viewBox="0 0 64 64"><path d="M32 4c2 18 10 26 28 28-18 2-26 10-28 28-2-18-10-26-28-28C22 30 30 22 32 4z" fill="#FFF8EC"/></symbol>
+    <symbol id="d-zzz" viewBox="0 0 64 64"><path d="M8 20h14L8 36h14M30 10h12L30 24h12M46 34h10l-10 12h10" fill="none"/></symbol>
+  </defs>
+</svg>
+
+<div id="stage" aria-live="polite">
+  <div id="bars"></div>
+  <div id="label" class="mono"></div>
+  <div class="crop" aria-hidden="true"><span></span></div>
+  <button id="sound" class="no-nav mono" aria-pressed="true" aria-label="Couper le son">♪ <span>son</span></button>
+  <div id="yt" aria-hidden="true"></div>
+
+  <!-- 0 INTRO -->
+  <section class="screen s-intro" data-bg="#FFD83D" data-page="#FFF1B3" data-fg="ink" data-label="VIE DE COM' — ÉDITION 2026" data-cap="cours">
+    <div class="intro-bands" aria-hidden="true"><i style="--c:#5B5BFF"></i><i style="--c:#FF4D2E"></i><i style="--c:#1FD18B"></i><i style="--c:#FF9ECF"></i></div>
+    <p class="kicker a-up">01.01 → 08.12.2026 · Lyon 2</p>
+    <h1 class="intro-title a-up d1">VIE<br>DE<br>COM'</h1>
+    <p class="lead a-up d2"><b>Angelo</b> : étudiant du mercredi au vendredi, communicant le lundi et le mardi, photographe le week-end.</p>
+    <p class="hint mono a-up d3">Touche pour commencer →</p>
+    <svg class="doodle float" style="right:8%;top:18%;width:22%"><use href="#d-camera"/></svg>
+    <svg class="doodle wobble" style="right:6%;bottom:30%;width:14%"><use href="#d-cup"/></svg>
+    <svg class="doodle spin" style="right:6%;top:52%;width:12%"><use href="#d-spark"/></svg>
+    <svg class="doodle float d2" style="left:6%;bottom:22%;width:12%"><use href="#d-spark"/></svg>
+  </section>
+
+  <!-- 1 HEURES DE COURS / AGENDA -->
+  <section class="screen" data-bg="#5B5BFF" data-page="#C9C9FF" data-fg="paper" data-label="FORMAT 01/12 — AGENDA" data-cap="cours">
+    <p class="kicker">🎓 Étudiant</p>
+    <p class="big"><span class="tilde">≈</span><span data-count="330">0</span> h</p>
+    <p class="sub">de cours en 2026, M1 et M2 confondus. Sans compter les 90 h de mémoire et de projet encadré.</p>
+    <div class="panel agenda a-up d1">
+      <div class="ag-head mono"><span></span><span>Mer</span><span>Jeu</span><span>Ven</span></div>
+      <div class="ag-body">
+        <div class="ag-hours mono"><span>8h</span><span>10h</span><span>12h</span><span>14h</span><span>16h</span></div>
+        <div class="ag-col"><b class="ev" style="--t:0;--h:3;--c:#FF9ECF;--i:0">Formes &amp; formats du web</b><b class="ev" style="--t:5;--h:4;--c:#FFD83D;--i:3">Techniques d'intégration</b></div>
+        <div class="ag-col"><b class="ev" style="--t:0;--h:3;--c:#1FD18B;--i:1">Webdesign</b><b class="ev" style="--t:5;--h:2;--c:#FF8A3D;--i:4">Conception éditoriale</b><b class="ev" style="--t:7;--h:1;--c:#8C8CFF;--i:6">Webzine</b></div>
+        <div class="ag-col"><b class="ev" style="--t:0;--h:3;--c:#FFF8EC;--i:2">Stratégie de com'</b><b class="ev" style="--t:4;--h:4;--c:#FFD83D;--i:5">Techniques d'intégration</b></div>
+      </div>
+    </div>
+    <svg class="doodle shake" style="right:6%;top:10%;width:17%"><use href="#d-clock"/></svg>
+  </section>
+
+  <!-- 2 PROJETS DE GROUPE / MESSAGERIE -->
+  <section class="screen" data-bg="#8C8CFF" data-page="#DCDCFF" data-fg="ink" data-label="FORMAT 02/12 — MESSAGERIE" data-cap="cours">
+    <p class="kicker">🎓 Étudiant</p>
+    <p class="big" data-count="6">0</p>
+    <p class="sub">projets de groupe, donc 6 conversations à mettre en sourdine.</p>
+    <div class="panel chats">
+      <div class="chat" style="--i:0"><i style="--c:#FF9ECF">🎧</i><div><b>Musique &amp; streaming (ARO)</b><span>qui a la grille d'entretien ??</span></div><em>3</em></div>
+      <div class="chat" style="--i:1"><i style="--c:#FFD83D">🎥</i><div><b>Street art Rillieux</b><span>dérush ce soir ?</span></div><em>12</em></div>
+      <div class="chat" style="--i:2"><i style="--c:#1FD18B">🎰</i><div><b>Enquête Winamax</b><span>on rend quand déjà</span></div><em>5</em></div>
+      <div class="chat" style="--i:3"><i style="--c:#FF8A3D">🛒</i><div><b>Maquette e-commerce</b><span>j'ai touché à rien promis</span></div><em>8</em></div>
+      <div class="chat" style="--i:4"><i style="--c:#5B5BFF">🔮</i><div><b>Expo « Magique »</b><span>la slide 14 est à revoir</span></div><em>2</em></div>
+      <div class="chat" style="--i:5"><i style="--c:#FF4D2E">🎤</i><div><b>Conf métiers du web</b><span>capsule 3 exportée ✅</span></div><em>21</em></div>
+    </div>
+    <svg class="doodle pop" style="right:8%;top:9%;width:18%"><use href="#d-bubble"/></svg>
+  </section>
+
+  <!-- 3 OUTILS / DOCK -->
+  <section class="screen" data-bg="#2E2EB8" data-page="#B9B9F0" data-fg="paper" data-label="FORMAT 03/12 — ÉCRAN D'ACCUEIL" data-cap="cours">
+    <p class="kicker">🎓 Étudiant · 💼 Communicant</p>
+    <p class="big" data-count="9">0</p>
+    <p class="sub">outils pour tout faire : concevoir, retoucher, monter, s'organiser.</p>
+    <div class="home">
+      <div class="app" style="--i:0;--b:#1E1E1E;--f:#A259FF"><i>Fi</i><span>Figma</span></div>
+      <div class="app" style="--i:1;--b:#00C4CC;--f:#fff"><i>Ca</i><span>Canva</span></div>
+      <div class="app" style="--i:2;--b:#D97757;--f:#fff"><i>Cl</i><span>Claude</span></div>
+      <div class="app" style="--i:3;--b:#FFF8EC;--f:#1FA463"><i>Dr</i><span>Drive</span></div>
+      <div class="app" style="--i:4;--b:#FFFFFF;--f:#15131A"><i>No</i><span>Notion</span></div>
+      <div class="app" style="--i:5;--b:#001E36;--f:#31A8FF"><i>Ps</i><span>Photoshop</span></div>
+      <div class="app" style="--i:6;--b:#00005B;--f:#9999FF"><i>Pr</i><span>Premiere</span></div>
+      <div class="app" style="--i:7;--b:#330000;--f:#FF9A00"><i>Ai</i><span>Illustrator</span></div>
+      <div class="app" style="--i:8;--b:#001E36;--f:#31A8FF"><i>Lr</i><span>Lightroom</span></div>
+    </div>
+    <svg class="doodle tap" style="left:58%;top:70%;width:14%"><use href="#d-cursor"/></svg>
+  </section>
+
+  <!-- 4 PHOTOS / LIGHTROOM -->
+  <section class="screen" data-bg="#FF4D2E" data-page="#FFC2B5" data-fg="ink" data-label="FORMAT 04/12 — LIGHTROOM" data-cap="photo">
+    <p class="kicker">📸 Photographe</p>
+    <div class="panel lr">
+      <div class="lr-top mono"><span>Bibliothèque › 2026 › Sport</span><span>★★★★★</span></div>
+      <div class="lr-grid" id="lrGrid"></div>
+    </div>
+    <p class="big" data-count="5342">0</p>
+    <p class="sub">photos gardées dans Lightroom, triées une par une.</p>
+    <div class="chips mono"><span>Sony A6700</span><span>17-70 ƒ2.8</span><span>70-180 ƒ2.8</span></div>
+    <svg class="doodle flash" style="right:4%;top:6%;width:20%"><use href="#d-flash"/></svg>
+  </section>
+
+  <!-- 5 MATCHS / SCORE -->
+  <section class="screen" data-bg="#FF8A3D" data-page="#FFD5B5" data-fg="ink" data-label="FORMAT 05/12 — TABLEAU DE SCORE" data-cap="photo">
+    <p class="kicker">📸 Photographe</p>
+    <div class="board a-up">
+      <div class="board-top mono"><span>SAISON 2026</span><span class="live">● LIVE</span></div>
+      <div class="board-score">
+        <div><span class="mono">ANGELO</span><b data-count="42">0</b></div>
+        <i>–</i>
+        <div><span class="mono">CANAPÉ</span><b>0</b></div>
+      </div>
+      <div class="board-foot mono">MATCHS COUVERTS · SOCHAUX, DIJON, TOURNOI MAURICE REVELLO…</div>
+    </div>
+    <p class="sub big-sub">Soit <b>≈ 127 photos gardées par match</b>. Et la montée du FCSM en Ligue 2 depuis la pelouse.</p>
+    <svg class="doodle roll" style="left:4%;bottom:8%;width:18%"><use href="#d-ball"/></svg>
+  </section>
+
+  <!-- 6 INSTAGRAM / NOTIFS -->
+  <section class="screen" data-bg="#FF9ECF" data-page="#FFE0F0" data-fg="ink" data-label="FORMAT 06/12 — NOTIFICATIONS" data-cap="photo">
+    <p class="kicker">📸 Photographe · @by.angelooo</p>
+    <p class="big" data-count="466867">0</p>
+    <p class="sub">vues sur Instagram cette année.</p>
+    <div class="notifs">
+      <div class="notif" style="--i:0"><i>IG</i><div><b>Instagram · maintenant</b><span>Ton post « il a signé en Premier League » a atteint <b>66 889 vues</b>. Ton record de l'année.</span></div></div>
+      <div class="notif" style="--i:1"><i>IG</i><div><b>Instagram · cette année</b><span><b>15 810 j'aime</b> sur tes publications ❤️</span></div></div>
+      <div class="notif" style="--i:2"><i>IG</i><div><b>Instagram · 42 matchs</b><span>Tribunes, pelouses, fumigènes : ton feed sent le terrain.</span></div></div>
+    </div>
+    <svg class="doodle rise" style="right:8%;bottom:14%;width:12%"><use href="#d-heart"/></svg>
+    <svg class="doodle rise d2" style="right:24%;bottom:6%;width:8%"><use href="#d-heart"/></svg>
+    <svg class="doodle rise d3" style="right:2%;bottom:4%;width:9%"><use href="#d-heart"/></svg>
+  </section>
+
+  <!-- 7 TOP PHOTOS / CARROUSEL -->
+  <section class="screen s-photos" data-bg="#15131A" data-page="#FF4D2E" data-fg="paper" data-label="FORMAT 07/12 — CARROUSEL" data-cap="photo">
+    <p class="kicker">📸 Mes 6 photos de l'année →</p>
+    <div class="carousel no-nav" id="carousel">
+      <figure><img src="img/photos/DSC08128-1-1.jpg" alt="Un joueur fume un cigare pendant la soirée de montée" loading="lazy"><figcaption><b>Le cigare.</b> La nuit de la montée, la fête continue.<span class="mono">Soirée de montée · FCSM</span></figcaption></figure>
+      <figure><img src="img/photos/DSC07957-1-scaled.jpg" alt="Envahissement de terrain après la montée du FCSM en Ligue 2" loading="lazy"><figcaption><b>La montée.</b> Envahissement de terrain, FCSM en Ligue 2.<span class="mono">15.05 · 32 mm · 1/1250 s · ƒ2.8 · ISO 2500</span></figcaption></figure>
+      <figure><img src="img/photos/DSC02747-1-scaled.jpg" alt="Derby DFCO–FCSM en pose lente, fumigènes en tribune" loading="lazy"><figcaption><b>Le derby.</b> DFCO–FCSM en pose lente, fumigène en fond.<span class="mono">17.04 · 75 mm · 1/15 s · ƒ22 · ISO 1250</span></figcaption></figure>
+      <figure><img src="img/photos/DSC05119-1.jpg" alt="Profil d'un joueur en gros plan, gouttes de sueur" loading="lazy"><figcaption><b>Le détail.</b> Un visage, chaque goutte.<span class="mono">02.05 · 70 mm · 1/1250 s · ƒ2.8 · ISO 640</span></figcaption></figure>
+      <figure><img src="img/photos/DSC09141-1-1-scaled.jpg" alt="Joueurs du Congo alignés pendant l'hymne, un visage concentré au centre" loading="lazy"><figcaption><b>L'hymne.</b> Congo, Tournoi Maurice Revello.<span class="mono">Tournoi Maurice Revello</span></figcaption></figure>
+      <figure><img src="img/photos/DSC09174-Dupliquer.jpg" alt="L'équipe d'Arabie saoudite en cercle avant le match, au grand angle" loading="lazy"><figcaption><b>Le cercle.</b> Arabie saoudite, avant le coup d'envoi.<span class="mono">10.06 · 21 mm · 1/1600 s · ƒ2.8 · ISO 100</span></figcaption></figure>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- 8 RYTHME / CHARGEMENT -->
+  <section class="screen" data-bg="#1FD18B" data-page="#B6F5D8" data-fg="ink" data-label="FORMAT 08/12 — CHARGEMENT" data-cap="alt">
+    <p class="kicker">💼 Communicant · Les Taillis, Bron</p>
+    <p class="title">Alternance.exe</p>
+    <div class="loader">
+      <div class="load-bar"><i class="w" style="--w:56%"></i><i class="s" style="--w:44%"></i></div>
+      <div class="legend mono"><span><b class="sq w"></b><span data-count="37">0</span> j en entreprise</span><span><b class="sq s"></b><span data-count="29">0</span> j à la fac</span></div>
+    </div>
+    <div class="week">
+      <div style="--i:0" class="w">L<small>💼</small></div><div style="--i:1" class="w">M<small>💼</small></div><div style="--i:2" class="s">M<small>🎓</small></div><div style="--i:3" class="s">J<small>🎓</small></div><div style="--i:4" class="s">V<small>🎓</small></div><div style="--i:5" class="p">S<small>📸</small></div><div style="--i:6" class="p">D<small>📸</small></div>
+    </div>
+    <p class="sub">Depuis septembre, la semaine type. Les jours de repos ? Rangés dans le dossier « plus tard ».</p>
+    <svg class="doodle swing" style="right:8%;bottom:10%;width:20%"><use href="#d-brief"/></svg>
+    <svg class="doodle swing d2" style="right:34%;bottom:12%;width:15%"><use href="#d-bag"/></svg>
+  </section>
+
+  <!-- 9 VISUELS / CANVAS -->
+  <section class="screen" data-bg="#B6F5D8" data-page="#E3FBF0" data-fg="ink" data-label="FORMAT 09/12 — PLAN DE TRAVAIL" data-cap="alt">
+    <p class="kicker">💼 Communicant</p>
+    <p class="big" data-count="10">0</p>
+    <p class="sub">visuels pour le centre social : affiches, posts, agendas. Plus une nouvelle charte graphique (V6 : 6 pôles, 6 couleurs).</p>
+    <div class="panel canvas">
+      <div class="cv-top mono"><span>Les Taillis — Charte V6</span><span>100 %</span></div>
+      <div class="cv-grid">
+        <img style="--i:0" src="img/visuels/v1.jpg" alt="Affiche Halloween" loading="lazy">
+        <img style="--i:1" src="img/visuels/v2.jpg" alt="Affiche Réveillon de l'amitié" loading="lazy">
+        <img style="--i:2" src="img/visuels/v3.jpg" alt="Affiche Repas des Cuisin'elles" loading="lazy">
+        <img style="--i:3" src="img/visuels/v4.jpg" alt="Affiche Atelier équilibre alimentaire" loading="lazy">
+        <img style="--i:4" src="img/visuels/v5.jpg" alt="Post Maison du Pays de la Noix" loading="lazy">
+        <div class="cv-more" style="--i:5"><img src="img/visuels/v6.jpg" alt="Post portes ouvertes Cabane à jeux" loading="lazy"><b>+4</b></div>
+      </div>
+    </div>
+    <svg class="doodle paint" style="right:5%;top:8%;width:16%"><use href="#d-brush"/></svg>
+  </section>
+
+  <!-- 10 ARGENT / CONVERTISSEUR -->
+  <section class="screen has-rain" data-bg="#0FA968" data-page="#B6F5D8" data-fg="paper" data-label="FORMAT 10/12 — CONVERTISSEUR" data-cap="alt">
+    <p class="kicker">💼 Communicant · mon salaire d'alternant</p>
+    <div class="panel conv a-up">
+      <div class="conv-row"><span class="mono">Montant</span><b>1 année d'alternance</b></div>
+      <div class="conv-eq">=</div>
+      <div class="conv-row hl"><b><span class="tilde">≈</span><span data-count="400">0</span></b><span>Tasty Crousty <small class="mono">(9 €)</small></span></div>
+      <div class="conv-row hl"><b><span class="tilde">≈</span><span data-count="6000">0</span></b><span>cafés à la machine <small class="mono">(0,60 €)</small></span></div>
+      <p class="conv-note mono">Taux de change étudiant · mis à jour en décembre 2026</p>
+    </div>
+    <p class="sub">On ne dira pas combien. Mais ça fait beaucoup de poulet.</p>
+    <div class="rain" aria-hidden="true">
+      <svg class="doodle fall" style="left:8%;width:13%;--d:0s"><use href="#d-box"/></svg>
+      <svg class="doodle fall" style="left:40%;width:10%;--d:.7s"><use href="#d-cup"/></svg>
+      <svg class="doodle fall" style="left:70%;width:12%;--d:1.3s"><use href="#d-box"/></svg>
+      <svg class="doodle fall" style="left:25%;width:9%;--d:2s"><use href="#d-coin"/></svg>
+      <svg class="doodle fall" style="left:84%;width:9%;--d:2.6s"><use href="#d-cup"/></svg>
+    </div>
+  </section>
+
+  <!-- 11 TRAJETS + BLOCUS / PLAN -->
+  <section class="screen" data-bg="#FFD83D" data-page="#FFF1B3" data-fg="ink" data-label="FORMAT 11/12 — PLAN DE TRAJETS" data-cap="vie">
+    <p class="kicker">🎉 Vie étudiante · Tram T2</p>
+    <div class="panel map">
+      <svg viewBox="0 0 300 330" role="img" aria-label="Plan schématique de la ligne T2 avec les trajets les plus fréquents et un point rouge sur le lit">
+        <defs>
+          <radialGradient id="heat"><stop offset="0" stop-color="#FF4D2E" stop-opacity=".75"/><stop offset=".55" stop-color="#FF8A3D" stop-opacity=".3"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g stroke="#E8DFC9" stroke-width="1"><path d="M0 40H300M0 100H300M0 160H300M0 220H300M0 280H300M50 0V330M110 0V330M170 0V330M230 0V330"/></g>
+        <g class="heat"><ellipse cx="80" cy="80" rx="70" ry="52" fill="url(#heat)"/><ellipse cx="185" cy="220" rx="58" ry="44" fill="url(#heat)"/><ellipse cx="235" cy="265" rx="52" ry="46" fill="url(#heat)"/></g>
+        <path class="line" d="M20 25 L80 80 L145 150 L185 220 L235 265 L290 320" fill="none" stroke="#8E5BFF" stroke-width="7" stroke-linecap="round"/>
+        <g font-size="9" fill="#15131A">
+          <circle cx="80" cy="80" r="6" fill="#FFF8EC" stroke="#15131A" stroke-width="2.5"/><text x="92" y="76" font-weight="700">BRON HÔTEL DE VILLE</text><text x="92" y="88" fill="#0FA968">37 j · alternance</text>
+          <circle cx="185" cy="220" r="6" fill="#FFF8EC" stroke="#15131A" stroke-width="2.5"/><text x="74" y="214" font-weight="700">EUROPE UNIVERSITÉ</text><text x="110" y="226" fill="#2E2EB8">29 j · cours</text>
+          <circle cx="235" cy="265" r="6" fill="#FFF8EC" stroke="#15131A" stroke-width="2.5"/><text x="150" y="292" font-weight="700">MON ARRÊT</text>
+          <text x="14" y="16" fill="#8E5BFF" font-weight="700" font-size="12">T2</text>
+        </g>
+        <use href="#d-tram" class="tram" width="36" height="36" x="-18" y="-30" stroke="#15131A" stroke-width="3"><animateMotion dur="5s" repeatCount="indefinite" path="M20 25 L80 80 L145 150 L185 220 L235 265" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"/></use>
+        <g class="bedpin"><circle cx="262" cy="228" r="10" fill="#FF1F3D" class="pulse"/><circle cx="262" cy="228" r="8" fill="#FF1F3D"/><text x="262" y="210" text-anchor="middle" font-size="10" font-weight="700" fill="#FF1F3D">LE LIT</text></g>
+      </svg>
+    </div>
+    <p class="title">Lieu le plus fréquenté : ton lit.</p>
+    <p class="sub mono">Blocus : ~2 mois · occupation 100 % · 0 trajet</p>
+    <svg class="doodle zzz" style="right:6%;bottom:16%;width:14%"><use href="#d-zzz"/></svg>
+  </section>
+
+  <!-- 12 BANDE-SON / LECTEUR -->
+  <section class="screen s-music" data-bg="#FF9ECF" data-page="#FFE0F0" data-fg="ink" data-label="FORMAT 12/12 — LECTEUR" data-cap="vie">
+    <p class="kicker">🎉 Vie étudiante · la bande-son</p>
+    <p class="title">Un son pour chaque situation.</p>
+    <div class="tracks no-nav" id="tracks">
+      <div class="sit"><p class="mono">☀️ Se lever pour aller en cours</p>
+        <button data-id="6DBSDcKDo51KcUmEqCTHzB"><b>Je vis je visser</b> PNL</button>
+        <button data-id="4mmkhcEm1Ljy1U9nwtsxUo"><b>Through The Wire</b> Kanye West</button></div>
+      <div class="sit"><p class="mono">💪 Se motiver</p>
+        <button data-id="6o4nVtywF4F75RkOcDxrtd"><b>With That</b> Young Thug, Duke</button>
+        <button data-id="2E5I6EmETd8ST9SAHIfKiJ"><b>GANG</b> Cherry Pie</button></div>
+      <div class="sit"><p class="mono">🌙 Nuit blanche avant un rendu</p>
+        <button data-id="1J4RXX9fjPliGlHzvXlKtN"><b>Sur Paname</b> PNL</button>
+        <button data-id="4b7vk8SRcYgnxpk0JOIS7r"><b>Drugs You Should Try It</b> Travis Scott</button>
+        <button data-id="0joQFwiBKmi6X1Iq5R1ubH"><b>Codeine Crazy</b> Future</button></div>
+      <div class="sit"><p class="mono">🌴 Vacances</p>
+        <button data-id="4Olg35ikUrPTvhqwFWveRL"><b>Mélo Décalé</b> Tiakola</button></div>
+    </div>
+    <div class="player no-nav" id="player"><p class="mono">▶ Choisis un son</p></div>
+    <svg class="doodle spin-slow" style="right:-6%;top:6%;width:30%"><use href="#d-vinyl"/></svg>
+    <svg class="doodle float" style="right:20%;top:22%;width:9%"><use href="#d-note"/></svg>
+  </section>
+
+  <!-- 13 RÉCAP -->
+  <section class="screen s-recap" data-bg="#15131A" data-page="#FFD83D" data-fg="paper" data-label="RÉCAP — À PARTAGER" data-cap="vie">
+    <img id="recapImg" alt="Carte récapitulative de l'année 2026 d'Angelo">
+    <div class="recap-actions no-nav">
+      <button id="dl">Télécharger ma carte</button>
+      <button id="replay" class="ghost">Rejouer ↺</button>
+    </div>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
