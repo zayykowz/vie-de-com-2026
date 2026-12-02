@@ -97,8 +97,22 @@ document.getElementById('tracks').addEventListener('click', e => {
   const b = e.target.closest('button[data-id]'); if (!b) return;
   document.querySelectorAll('#tracks .playing').forEach(x => x.classList.remove('playing'));
   b.classList.add('playing');
+  const uri = `spotify:track:${b.dataset.id}`;
+  if (spCtl) { spCtl.loadUri(uri); spCtl.play(); return; }
+  if (spApi) { // premier clic : on crée le lecteur, il se lance dès qu'il est prêt
+    const el = document.createElement('div'); player.replaceChildren(el);
+    spApi.createController(el, { uri, width: '100%', height: 80, theme: 'dark' }, c => {
+      spCtl = c; c.addListener('ready', () => c.play());
+    });
+    return;
+  }
+  // API Spotify indisponible : ancien lecteur (2e clic nécessaire)
   player.innerHTML = `<iframe title="Lecteur Spotify : ${b.textContent.trim()}" src="https://open.spotify.com/embed/track/${b.dataset.id}?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
 });
+// API iFrame Spotify : permet de lancer la lecture au clic sur un titre
+let spApi = null, spCtl = null;
+window.onSpotifyIframeApiReady = api => { spApi = api; };
+document.head.appendChild(Object.assign(document.createElement('script'), { src: 'https://open.spotify.com/embed/iframe-api/v1', async: true }));
 
 /* ---------- carte récap (canvas → image téléchargeable) ---------- */
 let recapURL = null;
@@ -141,8 +155,8 @@ document.getElementById('dl').addEventListener('click', async () => {
 document.getElementById('replay').addEventListener('click', () => go(0));
 
 /* ---------- instrus de fond, une par casquette ----------
-   1) MP3 locaux (audio/, jamais publiés) : fondus entre casquettes
-   2) sinon (version en ligne) : lecteur YouTube invisible */
+   1) MP3 du dossier audio/ : fondus entre casquettes
+   2) si absents : lecteur YouTube invisible (avec pubs) */
 const BG = { cours: 'wdxej79X-58', photo: 'yB8Pd1TnEO8', alt: 'YvZVaPnH3vQ', vie: '_kLYgCGToio' };
 const VOL = 0.35, SKIP = { cours: 2.5 }; // Good Morning démarre à 2,5 s
 const soundBtn = document.getElementById('sound');
