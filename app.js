@@ -130,7 +130,7 @@ async function drawRecap() {
     ['#5B5BFF', PAPER, '🎓 ÉTUDIANT', '≈330 h', 'de cours · 6 projets de groupe · 9 outils'],
     ['#FF4D2E', INK, '📸 PHOTOGRAPHE', '5 342', 'photos · 42 matchs · 466 867 vues'],
     ['#1FD18B', INK, '💼 COMMUNICANT', '37 j', 'en entreprise · 10 visuels · ≈400 Tasty Crousty'],
-    ['#FF9ECF', INK, '🎉 VIE ÉTUDIANTE', '~2 mois', 'de blocus · 8 sons pour tenir'],
+    ['#FF9ECF', INK, '🎉 VIE ÉTUDIANTE', '~2 mois', 'de blocus · 9 sons pour tenir'],
   ];
   bands.forEach(([bg, fg, k, big, sub], i) => {
     const y = 400 + i * 340;
