@@ -181,8 +181,11 @@ const firstTouch = e => {
 ['pointerdown', 'keydown', 'touchstart'].forEach(ev => addEventListener(ev, firstTouch, true));
 local.cours.addEventListener('error', () => { useLocal = false; loadYouTube(); }, { once: true });
 
+// iPhone/iPad ignorent audio.volume (toujours 1) : le fondu n'aboutirait jamais et la piste ne serait jamais mise en pause
+const canVol = (() => { const t = new Audio(); t.volume = 0.5; return t.volume === 0.5; })();
 function fade(a, to, done) {
   clearInterval(a._f);
+  if (!canVol) { if (to === 0 && done) done(); return; } // pas de fondu : pause directe
   a._f = setInterval(() => {
     const v = a.volume + Math.sign(to - a.volume) * 0.03;
     if (Math.abs(to - a.volume) <= 0.03) { a.volume = to; clearInterval(a._f); done && done(); } else a.volume = Math.min(1, Math.max(0, v));
