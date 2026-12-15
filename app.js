@@ -184,7 +184,8 @@ local.cours.addEventListener('error', () => { useLocal = false; loadYouTube(); }
 // iPhone/iPad ignorent audio.volume (toujours 1) : le fondu n'aboutirait jamais et la piste ne serait jamais mise en pause
 const canVol = (() => { const t = new Audio(); t.volume = 0.5; return t.volume === 0.5; })();
 function fade(a, to, done) {
-  clearInterval(a._f);
+  clearInterval(a._f); clearTimeout(a._t);
+  if (done) a._t = setTimeout(done, 900); // filet de sécurité : l'instru qui doit s'arrêter est coupée quoi qu'il arrive
   if (!canVol) { if (to === 0 && done) done(); return; } // pas de fondu : pause directe
   a._f = setInterval(() => {
     const v = a.volume + Math.sign(to - a.volume) * 0.03;
